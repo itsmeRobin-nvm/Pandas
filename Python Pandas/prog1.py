@@ -5,8 +5,9 @@ engine = create_engine(
     "mysql+pymysql://root:1234@localhost:3306/hod"
 )
 
-df = pd.read_csv(r"C:\Users\mca-l\Downloads\annual-enterprise-survey-2025-financial-year-provisional-size-bands.csv")
-print(df)
+# print("The CSV file is being read and converted into a DataFrame")
+# df = pd.read_csv(r"C:\Users\mca-l\Downloads\annual-enterprise-survey-2025-financial-year-provisional-size-bands.csv")
+# print(df)
 
 # dataf = pd.DataFrame([
 #     ['John Smith','123 Main St',34],
@@ -17,12 +18,14 @@ print(df)
 
 # print(dataf)
 
-df= pd.read_json(r"C:\Users\mca-l\Downloads\Amazon_1-level_1-KB_formatted.json")
-print(df)
+# print("The .JSON file is being read and converted into a DataFrame")
+# df= pd.read_json(r"C:\Users\mca-l\Downloads\Amazon_1-level_1-KB_formatted.json")
+# print(df)
 
-df=pd.read_csv(r"C:\Users\mca-l\Downloads\sampletxt.txt")
-print(df)
+# print("The TXT file is being read and converted into a DataFrame")
+# df=pd.read_csv(r"C:\Users\mca-l\Downloads\sampletxt.txt")
+# print(df)
     
-
+print("The SQL database is being read and converted into a DataFrame")
 df=pd.read_sql("SELECT * FROM students", engine)
 print(df)
